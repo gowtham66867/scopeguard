@@ -1,0 +1,10 @@
+# Local Scopeguard state and cloned targets
+scopeguard.sqlite3
+scopeguard.sqlite3-shm
+scopeguard.sqlite3-wal
+repos/
+
+# Python and local machine artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
